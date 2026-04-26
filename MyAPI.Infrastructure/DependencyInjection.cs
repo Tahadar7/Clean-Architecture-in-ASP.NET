@@ -1,9 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 using MyAPI.Infrastructure.Persistency;
-using System;
-using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
-using System.Text;
 using Microsoft.Extensions.Options;
 using MyAPI.Domain.Options;
 using MyAPI.Application.Interfaces;

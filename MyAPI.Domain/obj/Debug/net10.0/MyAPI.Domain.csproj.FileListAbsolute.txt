@@ -1,0 +1,12 @@
+E:\ASP.NET\MyAPI\MyAPI.Domain\bin\Debug\net10.0\MyAPI.Domain.deps.json
+E:\ASP.NET\MyAPI\MyAPI.Domain\bin\Debug\net10.0\MyAPI.Domain.dll
+E:\ASP.NET\MyAPI\MyAPI.Domain\bin\Debug\net10.0\MyAPI.Domain.pdb
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.csproj.AssemblyReference.cache
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.AssemblyInfoInputs.cache
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.AssemblyInfo.cs
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.csproj.CoreCompileInputs.cache
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.dll
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\refint\MyAPI.Domain.dll
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\MyAPI.Domain.pdb
+E:\ASP.NET\MyAPI\MyAPI.Domain\obj\Debug\net10.0\ref\MyAPI.Domain.dll
